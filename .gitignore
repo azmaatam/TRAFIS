@@ -1,0 +1,12 @@
+node_modules/
+data/
+server/data/
+config/config.local.json
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+node_err.txt

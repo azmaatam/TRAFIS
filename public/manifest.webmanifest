@@ -1,0 +1,10 @@
+{
+  "name": "TRAFIS — Laporan Kondisi Jalan",
+  "short_name": "TRAFIS",
+  "lang": "id",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#f4f7f6",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
