@@ -9,7 +9,7 @@ npm start
 
 Buka http://127.0.0.1:3000. Jangan membuka `index.html` langsung dari disk: aplikasi yang dipakai dilayani dari `public/` dan memerlukan API lokal. Jika port 3000 terpakai, jalankan `PORT=3001 npm start`.
 
-## Pemeriksaan sebelum presentasi
+## Pemeriksaan dulu sebelumnya
 
 - Jalankan server lokal dan cek `/api/health`. Untuk demo tanpa menyentuh database utama, gunakan file SQLite baru: `TRAFIS_DB_PATH=./data/demo-kelas.sqlite PORT=3460 npm start`, lalu buka http://127.0.0.1:3460/. Jalankan hanya satu proses pada port tersebut.
 - Pasang bobot model sesuai panduan AI di bawah sebelum mencoba inferensi. Siapkan foto berizin secara terpisah; paket sumber tidak berisi foto, unggahan, kunci, atau database.
